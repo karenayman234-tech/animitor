@@ -1,0 +1,145 @@
+
+<!-- 
+ pta-000
+ pta-001
+ pta-002 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic Animation World</title>
+    <style>
+        body{
+   background-color: #a0e0f5;
+  font-family: Comic Sans MS;
+  text-align: center
+  
+}
+
+h1{
+  color: purple;
+}
+
+h2{
+  color: orange;
+}
+ol{
+  text-align: left;
+  display: inline-block;
+  font-size: 20px;
+}
+.animation-img{
+  width: 250px;
+  border-radius: 20px;
+  margin: 20px auto;
+  display: block;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+#moveBtn:hover {
+  transform: scale(1.2);
+  background-color: #FFDD99;
+}
+
+#character {
+  position:relative;
+   transition: all 0.5s ease;
+}
+.cloud {
+  position: absolute;
+  font-size: 50px;
+  animation: moveCloud 20s linear infinite;
+}
+
+@keyframes moveCloud {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(1000px); }
+}.fun-button {
+    font-size: 24px;
+    font-family: 'Comic Sans MS', cursive;
+    padding: 20px 40px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(45deg, #FFD700, #FF69B4);
+    color: white;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    position: relative;
+  }
+
+  .fun-button:hover {
+    transform: scale(1.2) rotate(-3deg);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+  }
+
+
+  .fun-button:active {
+    transform: scale(1) rotate(0deg);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+    </style>
+</head>
+<body>
+<h1>Magic Animation World</h1>
+<p>Hello friends! 👋</p>
+<p>Do you like cartoons? 🎬</p>
+<p>Here we will learn how animation works</p>
+<p>and create fun moving characters! ✨</p>
+
+<h2>What is Animation?</h2>
+<img src="4.jpg" class="animation-img">
+<p>Animation is many pictures shown very fast
+so they look like they are moving! 🎞️✨</p>
+<h2>🧸 Types of Animation :</h2>
+<img src="minion.jpg.jpg" class="animation-img">
+
+<ol>
+    <li>2D Animation: flat drawings that move 🐭</li>
+    <li>3D Animation: characters look real 🤖</li>
+    <li>Game Animation: makes games fun 🎮</li>
+</ol>
+<h2>✏️ How Animation Works</h2>
+<img src="3.jpg" class="animation-img">
+<ol>
+    <li>Draw a character 🧍</li>
+    <li>Move it step by step 🚶</li>
+    <li>Watch it come alive! 🎉</li>
+</ol>
+
+
+</p>
+<section id="fun-section" style="background-color: #d4b990; padding: 60px; text-align:center;">
+  <h2>Fun Section! 🎉</h2>
+  <p>play with the frag 🐸✨</p>
+  <p>Click the button and see the magic! ✨</p>
+  <button id="moveBtn" style="font-size:24px; padding:15px 30px; border-radius:12px; cursor:pointer;">
+    Click Me! 🐸
+  </button>
+  <div id="character" style="font-size:50px; margin-top:30px;">🐸</div>
+   </section>
+<section id="fun-section" style="position:relative; overflow:hidden; height:300px; background-color:#87CEEB;">
+  <h2 style="text-align:center;">Fun Section! 🎉</h2>
+  <div class="cloud" style="top:50px; left:-200px;">☁️</div>
+  <div class="cloud" style="top:100px; left:-300px;">☁️</div>
+  <div class="cloud" style="top:150px; left:-100px;">☁️</div>
+</section>
+<script>
+  let character = document.getElementById("character");
+  let moveBtn = document.getElementById("moveBtn");
+
+moveBtn.addEventListener("click", () => {
+  let randomX = Math.floor(Math.random() * 300); 
+  let randomY = Math.floor(Math.random() * 100); 
+  character.style.transform = `translate(${randomX}px, ${randomY}px)`;
+
+  moveBtn.innerText = "The frog jumped! 🐸✨";
+});
+</script>
+<p>Now that you had fun moving characters, let's learn how to make your own animations! 🎬✨</p>
+<button class="fun-button" onclick="window.open('https://scratch.mit.edu', '_blank');">
+  Click to Learn Animation! 🎨
+</button>
+
+</body>
+</html>
